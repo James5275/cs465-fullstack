@@ -1,8 +1,8 @@
 var express = require('express');
 var router = express.Router();
-var controller = require('../controller/travel');
+var controller = require('../controllers/travel');
 
 /* GET travel page */
-router.gert('/', controller.travel);
+router.get('/', controller.travel);
 
 module.exports = router;
